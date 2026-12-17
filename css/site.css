@@ -327,6 +327,6 @@ a.op:hover strong { text-decoration: underline; text-underline-offset: 4px; }
     .nav__links .btn { margin-left: .4rem; padding: .55rem .8rem; }
 }
 .art p strong { font-weight: 600; color: var(--g800); }
-.art__fig { margin: 2rem 0; }
-.art__fig img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 3px; }
-.art__fig figcaption { margin-top: .6rem; font-size: .8rem; line-height: 1.45; color: var(--muted); }
+.art__fig { margin: 3rem auto; padding: clamp(1rem, 3vw, 1.75rem); background: var(--cream); border: 1px solid var(--gold); border-radius: 6px; }
+.art__fig img { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 3px; }
+.art__fig figcaption { margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--line); text-align: center; font-size: .82rem; line-height: 1.55; color: var(--muted); }
