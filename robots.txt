@@ -1,0 +1,5 @@
+# Todos os rastreadores, incluindo os de buscadores de IA, podem ler o site inteiro.
+User-agent: *
+Allow: /
+
+Sitemap: https://yuripinheiro.adv.br/sitemap.xml
