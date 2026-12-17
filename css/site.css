@@ -304,3 +304,25 @@ a.area:hover .more i { transform: translateX(4px); }
     .pg--flow .steps li { padding: 1.1rem 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 1rem; }
     .pg--flow .steps li::before { padding: 0; margin: 0; background: none; }
 }
+
+/* Artigos de opinião */
+a.op { display: grid; gap: .4rem; color: inherit; }
+a.op strong { font-family: var(--serif); font-size: 1.35rem; line-height: 1.3; }
+a.op:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.op__data { font-size: .8rem; color: var(--muted); }
+.op__more { font-weight: 600; color: var(--g800); }
+.pg-head.pg-head--art { padding-bottom: clamp(3rem, 6vw, 4.5rem); }
+.pg-head--art h1 { max-width: 26ch; font-size: clamp(2rem, 4vw, 3.2rem); }
+.art { max-width: 46rem; }
+.art p + p { margin-top: 1.25rem; }
+.art a { color: var(--g800); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.art h2 { margin: 3rem 0 1.25rem; }
+.art__refs p { font-size: .88rem; line-height: 1.6; }
+/* menu com seis itens: aperta antes de virar hambúrguer */
+.nav__links a, .brand { white-space: nowrap; }
+@media (min-width: 961px) and (max-width: 1180px) {
+    .nav__row { gap: .75rem; }
+    .nav__links { gap: 0; }
+    .nav__links a:not(.btn) { padding: .5rem .5rem; font-size: .82rem; }
+    .nav__links .btn { margin-left: .4rem; padding: .55rem .8rem; }
+}
